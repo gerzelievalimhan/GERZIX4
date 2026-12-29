@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Каталог</title>
+    <meta name="description" content="GERZIX — Каталог. Учебный магазин игровой периферии: наушники, мыши и клавиатуры.">
+    <link rel="icon" type="image/webp" href="pulse-480.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="data.js" defer></script>
+    <script src="render.js" defer></script>
+    <script src="filters.js" defer></script>
+    <script src="form.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">GER<span>ZIX</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Меню</button>
+            <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link" href="catalog.html" aria-current="page">Каталог</a>
+                <a class="nav__link" href="about.html">О нас</a>
+                <a class="nav__link" href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <div class="container">
+            <div class="page-heading" id="catalog">
+                <h1>Каталог товаров</h1>
+                <p class="section__intro">Подбери игровую периферию по названию, категории и цене.</p>
+            </div>
+            <section class="section catalog-section" aria-labelledby="product-heading">
+                <h2 class="visually-hidden" id="product-heading">Товары</h2>
+                <div class="catalog-controls" role="group" aria-label="Поиск и фильтрация">
+                    <div class="control">
+                        <label for="search">Поиск по названию</label>
+                        <input type="search" id="search" placeholder="Например, Pulse" autocomplete="off">
+                    </div>
+                    <div class="control">
+                        <label for="category">Категория</label>
+                        <select id="category">
+                            <option value="all">Все категории</option>
+                            <option value="audio">Наушники</option>
+                            <option value="mouse">Мыши</option>
+                            <option value="keyboard">Клавиатуры</option>
+                        </select>
+                    </div>
+                    <div class="control">
+                        <label for="sort">Сортировка</label>
+                        <select id="sort">
+                            <option value="default">По умолчанию</option>
+                            <option value="price-asc">Цена: по возрастанию</option>
+                            <option value="price-desc">Цена: по убыванию</option>
+                            <option value="name-asc">Название: А–Я</option>
+                            <option value="name-desc">Название: Я–А</option>
+                        </select>
+                    </div>
+                    <button class="button button--outline" id="reset-filters" type="button">Сбросить</button>
+                </div>
+                <p class="catalog-count" id="results-count" role="status" aria-live="polite"></p>
+                <div class="grid" id="products-grid"></div>
+                <div class="empty-state" id="empty-state" hidden>
+                    <h3>Ничего не найдено</h3>
+                    <p>Попробуй изменить запрос или выбрать другую категорию.</p>
+                </div>
+                <noscript><p>Включите JavaScript для отображения каталога и поиска.</p></noscript>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="contacts.html">Обратная связь</a>
+            <a class="to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+        </div>
+    </footer>
+</body>
+</html>

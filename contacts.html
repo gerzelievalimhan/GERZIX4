@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Контакты</title>
+    <meta name="description" content="GERZIX — Контакты. Учебный магазин игровой периферии: наушники, мыши и клавиатуры.">
+    <link rel="icon" type="image/webp" href="pulse-480.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="data.js" defer></script>
+    <script src="render.js" defer></script>
+    <script src="filters.js" defer></script>
+    <script src="form.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">GER<span>ZIX</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Меню</button>
+            <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link" href="catalog.html">Каталог</a>
+                <a class="nav__link" href="about.html">О нас</a>
+                <a class="nav__link" href="contacts.html" aria-current="page">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="section container" id="contacts">
+            <div class="page-heading"><h1>Контакты</h1></div>
+            <p class="section__intro">Заполни форму, чтобы оформить учебную заявку.</p>
+            <div class="contact-layout">
+                <article class="contact-card">
+                    <h2>Информация</h2>
+                    <p><strong>GERZIX</strong> — демонстрационный интернет-магазин.</p>
+                    <p>В этом проекте нет реальной продажи товаров или обработки платежей.</p>
+                    <a class="button button--outline" href="catalog.html">Вернуться в каталог</a>
+                </article>
+                <form class="form" id="form" novalidate>
+                    <h2>Оставить заявку</h2>
+                    <div class="form__field">
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="given-name" required aria-describedby="name-error">
+                        <span class="field-error" id="name-error"></span>
+                    </div>
+                    <div class="form__field">
+                        <label for="email">Электронная почта</label>
+                        <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required aria-describedby="email-error">
+                        <span class="field-error" id="email-error"></span>
+                    </div>
+                    <div class="form__field">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" name="phone" type="tel" placeholder="+7 (999) 123-45-67" autocomplete="tel" required aria-describedby="phone-error">
+                        <span class="field-error" id="phone-error"></span>
+                    </div>
+                    <div class="form__field">
+                        <label for="product">Товар</label>
+                        <select id="product" name="product">
+                            <option value="">Не выбран</option>
+                            <option value="Другой вопрос">Другой вопрос</option>
+                        </select>
+                    </div>
+                    <div class="form__field">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Ваш вопрос или комментарий" required aria-describedby="message-error"></textarea>
+                        <span class="field-error" id="message-error"></span>
+                    </div>
+                    <button class="button" type="submit" id="submit" disabled>Отправить</button>
+                    <p class="form__note">Это демонстрационная форма. Данные не отправляются на сервер.</p>
+                    <p class="form__status" id="status" role="status" aria-live="polite"></p>
+                    <noscript><p>Для демонстрации отправки включите JavaScript.</p></noscript>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="contacts.html">Обратная связь</a>
+            <a class="to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+        </div>
+    </footer>
+</body>
+</html>

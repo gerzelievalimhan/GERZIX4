@@ -1,0 +1,61 @@
+/* Desktop First: базовые стили находятся в styles.css.
+   Медиазапросы переопределяют их при уменьшении ширины окна. */
+
+/* Планшеты и небольшие экраны: 768 px и меньше. */
+@media (max-width: 768px) {
+    .header__inner {
+        padding: 12px 0;
+        gap: 10px;
+    }
+    .js .menu-toggle:not([hidden]) { display: inline-flex; align-items: center; }
+    .js .nav:not(.is-open) { display: none; }
+    .nav {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+    .nav__link { padding: 10px 12px; }
+    .nav__link[aria-current="page"] {
+        background: #25252b;
+        border-radius: 6px;
+    }
+    .hero__inner, .contact-layout, .product-detail {
+        grid-template-columns: 1fr;
+    }
+    .hero__inner { padding: 42px 0; gap: 28px; }
+    .hero { min-height: 0; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .section { padding: 38px 0; }
+    .product-detail { gap: 22px; }
+    .table-hint { display: block; }
+}
+
+/* Смартфоны: 480 px и меньше. */
+@media (max-width: 480px) {
+    .grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: clamp(36px, 10vw, 48px); letter-spacing: -1px; }
+    .hero__text { font-size: 16px; }
+    .hero__actions { flex-direction: column; }
+    .hero__actions .button, .product-detail__info .button { width: 100%; }
+    .contact-card, .form { padding: 18px; }
+    .product-card { padding: 14px; }
+    .page-heading { padding-top: 20px; }
+    .to-top { right: 10px; bottom: 10px; }
+    .to-top { position: static; margin-left: auto; }
+    .footer__inner { padding-right: 0; }
+}
+
+/* Учитываем системное предпочтение пользователя по снижению анимации. */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+
+/* Адаптация элементов поиска, фильтра и сортировки. */
+@media (max-width: 900px) {
+    .catalog-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+    .catalog-controls { grid-template-columns: 1fr; padding: 14px; }
+}

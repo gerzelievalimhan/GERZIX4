@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Главная</title>
+    <meta name="description" content="GERZIX — Главная. Учебный магазин игровой периферии: наушники, мыши и клавиатуры.">
+    <link rel="icon" type="image/webp" href="pulse-480.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="data.js" defer></script>
+    <script src="render.js" defer></script>
+    <script src="filters.js" defer></script>
+    <script src="form.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">GER<span>ZIX</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Меню</button>
+            <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html" aria-current="page">Главная</a>
+                <a class="nav__link" href="catalog.html">Каталог</a>
+                <a class="nav__link" href="about.html">О нас</a>
+                <a class="nav__link" href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <section class="hero">
+            <div class="container hero__inner">
+                <div>
+                    <h1>Техника для<br>твоей <span class="accent">игры.</span></h1>
+                    <p class="hero__text">Игровая периферия для тех, кто ценит комфорт, точность и стиль. Собери своё игровое место вместе с GERZIX.</p>
+                    <div class="hero__actions">
+                        <a class="button" href="catalog.html">Смотреть каталог</a>
+                        <a class="button button--outline" href="#advantages">Наши преимущества</a>
+                    </div>
+                </div>
+                <div class="hero__visual"><img class="hero__image" src="pulse-480.webp" srcset="pulse-480.webp 480w, pulse-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1217px) 42vw, 505px" width="960" height="640" alt="Чёрные игровые наушники с красной окантовкой" loading="eager" fetchpriority="high" decoding="async"></div>
+            </div>
+        </section>
+        <section class="section container" id="catalog">
+            <h2 class="section__title">Популярные товары</h2>
+            <p class="section__intro">Три главных компонента игрового места.</p>
+            <div class="grid" id="popular-products"></div>
+            <noscript><p>Для отображения товаров включите JavaScript.</p></noscript>
+        </section>
+        <section class="section section--panel" id="advantages">
+            <div class="container">
+                <h2 class="section__title">Почему GERZIX?</h2>
+                <div class="grid">
+                    <article class="feature"><h3>Удобный выбор</h3><p>Характеристики и цены собраны в одном каталоге.</p></article>
+                    <article class="feature"><h3>Для геймеров</h3><p>Периферия для игр, учёбы и повседневных задач.</p></article>
+                    <article class="feature"><h3>Простая заявка</h3><p>Выбери товар и заполни форму обратной связи.</p></article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="contacts.html">Обратная связь</a>
+            <a class="to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+        </div>
+    </footer>
+</body>
+</html>
